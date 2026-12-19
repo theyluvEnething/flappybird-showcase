@@ -1,6 +1,6 @@
 # Flappy Bird Showcase
 
-A small browser game for Philipp Gurndin's Git and GitHub demo in Tools in Data Science at the University of Vienna.
+A small browser game for a Git and GitHub demo.
 
 Download the ZIP from [Releases](https://github.com/theyluvEnething/flappybird-showcase/releases), unzip it, and open `index.html` in a browser. The game has no dependencies and works offline. The repository's `index.html` works the same way.
 
